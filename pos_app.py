@@ -389,5 +389,5 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = POSApp(root)
     app.setup_context_menu()
-    app.update_clock()  # Shto këtë linjë
+    app.update_clock()  
     root.mainloop()
